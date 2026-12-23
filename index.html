@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>План А и Б — набор операторов колл-центров удалённо по всей России</title>
+<meta name="description" content="Внешний рекрутинговый партнёр по набору операторов колл-центров. Своя база, оплата за вышедшего кандидата, гарантия замены.">
+<style>*{margin:0;padding:0;box-sizing:border-box}
+:root{--ink:#2b2520;--soft:#5c5348;--accent:#8a5a2b;--accent-dark:#6b4a22;--bg:#faf6f0;--line:#e7ddce;--card:#ffffff}
+body{font-family:'Segoe UI',Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;font-weight:700}
+.wrap{max-width:920px;margin:0 auto;padding:0 24px}
+.topbar{border-bottom:1px solid var(--line);padding:18px 0}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.brand{font-size:19px;font-weight:700;color:var(--accent-dark)}
+.brand small{display:block;font-size:12px;color:var(--soft);font-weight:400;letter-spacing:.4px}
+.topbtn{font-family:'Segoe UI',sans-serif;background:var(--accent-dark);color:#fff;text-decoration:none;padding:10px 22px;border-radius:26px;font-size:14px;font-weight:600}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:12px}
+.nav a{color:var(--accent-dark);text-decoration:none;font-size:14.5px;font-weight:600}
+.hero{padding:58px 0 46px}
+.hero h1{font-size:clamp(30px,4.8vw,42px);line-height:1.28;margin-bottom:18px}
+.hero .lede{color:var(--soft);font-size:18px;max-width:660px;margin-bottom:26px}
+.btn{display:inline-block;background:var(--accent-dark);color:#fff;text-decoration:none;font-weight:700;padding:15px 34px;border-radius:32px}
+.btn:hover{opacity:.9}
+.miniform{display:flex;gap:10px;max-width:480px;margin-bottom:22px;flex-wrap:wrap}
+.miniform input{flex:1;min-width:200px;border:1px solid var(--line);border-radius:26px;padding:12px 18px;font-size:15px;font-family:'Segoe UI',Arial,sans-serif}
+.mini-btn{background:var(--accent-dark);color:#fff;border:none;border-radius:26px;padding:12px 24px;font-weight:700;cursor:pointer;font-size:14.5px;font-family:'Segoe UI',Arial,sans-serif}
+.nums{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.num{background:var(--card);border:1px dashed var(--accent);border-radius:14px;padding:14px 22px;min-width:160px}
+.num b{display:block;font-size:22px;color:var(--accent);font-family:'Segoe UI',Arial,sans-serif}
+.num span{font-size:13.5px;color:var(--soft)}
+section{padding:46px 0;border-top:1px solid var(--line)}
+h2{font-size:25px;margin-bottom:10px}
+.sub{color:var(--soft);margin-bottom:26px;font-size:16.5px;max-width:640px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 2px 10px rgba(60,40,10,.05)}
+.card h3{font-size:17px;margin-bottom:9px;color:var(--accent-dark)}
+.card p{color:var(--soft);font-size:14.8px}
+.tbig{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px}
+.price-hero{background:#fff;border:2px solid var(--accent);border-radius:16px;padding:26px;text-align:center}
+.price-hero b{display:block;font-size:38px;color:var(--accent-dark);font-family:Georgia,'Times New Roman',serif;line-height:1.2}
+.price-hero span{color:var(--soft);font-size:15px}
+.tnote{margin-top:16px;font-size:14px;color:var(--soft);background:var(--card);border:1px dashed var(--accent);border-radius:12px;padding:12px 18px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px}
+.step b.n{display:inline-flex;width:30px;height:30px;align-items:center;justify-content:center;background:var(--accent);color:#fff;border-radius:50%;margin-bottom:10px;font-family:'Segoe UI',Arial,sans-serif}
+.step h3{font-size:16.5px;margin-bottom:8px;color:var(--ink)}
+.step p{color:var(--soft);font-size:14.5px}
+.diff{background:#f3ead9;border-radius:18px;padding:30px}
+.diff h2{margin-bottom:18px}
+.diff ul{list-style:none}
+.diff li{position:relative;padding:10px 0 10px 30px;border-bottom:1px dashed #d9c39d;font-size:15.8px;color:#4a4238}
+.diff li:last-child{border-bottom:none}
+.diff li::before{content:'→';position:absolute;left:0;color:var(--accent);font-weight:700;font-family:'Segoe UI',Arial,sans-serif}
+.plan-a{margin-top:18px;font-size:15.5px;color:var(--accent-dark)}
+.cta{background:var(--accent-dark);border-radius:20px;padding:38px;color:#fff;text-align:center}
+.cta h2{color:#fff;margin-bottom:10px}
+.cta p{opacity:.9;margin-bottom:22px;font-size:16.5px}
+.contact-note{font-size:14.5px;opacity:.9;margin:0 0 10px}
+.contact-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:6px}
+.c-btn{background:#fff;color:var(--accent-dark);padding:12px 26px;border-radius:30px;text-decoration:none;font-size:14.5px;font-weight:600}
+.c-btn:hover{opacity:.9}
+.form{max-width:520px;margin:0 auto 6px;text-align:left}
+.form input,.form textarea{width:100%;background:#fff;border:1px solid rgba(255,255,255,.45);border-radius:12px;padding:13px 16px;font-size:15px;margin-bottom:10px;font-family:'Segoe UI',Arial,sans-serif;color:#26242a}
+.form textarea{resize:vertical}
+.send-btn{width:100%;background:#fff;color:var(--accent-dark);border:none;border-radius:26px;padding:14px;font-size:15.5px;font-weight:700;cursor:pointer;font-family:'Segoe UI',Arial,sans-serif}
+.send-btn:hover{opacity:.92}
+footer{padding:30px 0;color:var(--soft);font-size:13px;text-align:center}
+@media(max-width:560px){.hero{padding:44px 0 36px}.nums{gap:8px}}</style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="wrap">
+      <div class="brand">План А и Б<small>набор операторов колл-центров</small></div>
+      <a class="topbtn" href="#contact">Оставить заявку</a>
+    </div>
+    <div class="wrap"><nav class="nav"><a href="#tariffs">Тарифы</a><a href="#services">Услуги</a><a href="#guarantees">Гарантия подбора</a><a href="#how">Как проходит</a><a href="#contact">Контакты</a></nav></div>
+  </div>
+
+  <div class="wrap">
+
+    <div class="hero">
+      <h1>Внешний рекрутинговый партнёр для аутсорс-центров, агентств найма и компаний — удалённо по всей России</h1>
+      <p class="lede">Массовый набор операторов колл-центров: входящие, исходящие, чаты. Своя база кандидатов, понятные сроки, оплата по факту результата.</p>
+      <div class="miniform">
+        <input id="m-contact" placeholder="Телефон или Telegram/VK">
+        <button class="mini-btn" onclick="mSend()">Оставить заявку</button>
+      </div>
+      <div class="nums">
+        <div class="num"><b>1000+</b><span>кандидатов в базе</span></div>
+        <div class="num"><b>В тот же день</b><span>первые кандидаты</span></div>
+        <div class="num"><b>РФ</b><span>география работы</span></div>
+        <div class="num"><b>0 ₽</b><span>до выхода людей на смену</span></div>
+      </div>
+    </div>
+
+    <section id="tariffs">
+      <h2>Тарифы</h2>
+      <p class="sub">Оплата за людей, вышедших на линию.</p>
+      <div class="tbig">
+        <div class="price-hero"><b>4 000 ₽</b><span>за кандидата, который вышел на линию</span></div>
+      </div>
+      <p class="tnote">Для сравнения: вилка рынка масс-подбора линейного персонала — от 15 000 ₽ за вышедшего сотрудника. Мои ставки — заметно ниже.</p>
+    </section>
+
+    <section id="services">
+      <h2>Услуги</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Подбор операторов под линию</h3>
+          <p>Входящие, исходящие, чаты, смешанный формат. Отбор под конкретный продукт, график и формат работы — с проверкой готовности к удалёнке.</p>
+        </div>
+        <div class="card">
+          <h3>Массовый набор к дате</h3>
+          <p>Под старт нового направления или под действующую линию, которая набирает людей постоянно: объём берём в работу и закрываем по согласованному плану.</p>
+        </div>
+        <div class="card">
+          <h3>Постоянный поток набора</h3>
+          <p>Когда набор нужен постоянно, а HR-отдел расширять не хочется: я закрываю вакансии в потоке — вы занимаетесь линией.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="guarantees">
+      <h2>Гарантия подбора</h2>
+      <p class="sub">Как я работаю — заранее и по-честному.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Оплата по факту</h3>
+          <p>Расчёт за людей, которые вышли на смену.</p>
+        </div>
+        <div class="card">
+          <h3>Свободная замена в гарантийный период</h3>
+          <p>Если в первые недели кандидат всё же решит развиваться в другом направлении — подберу вам нового человека без доплат.</p>
+        </div>
+        <div class="card">
+          <h3>Понятный процесс</h3>
+          <p>Одна заявка запускает работу: дальше обсуждаем объём и формат в переписке — без длинных согласований.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="diff">
+        <h2>Почему это работает</h2>
+        <ul>
+          <li>Скорость: не нужно ждать откликов на свежую вакансию — первые кандидаты выходят из готовой базы уже в день согласования заявки.</li>
+          <li>Точность: в кандидате проверяется то, чего не видно в резюме — способность держать темп линии, а не «приятный голос».</li>
+          <li>Резерв и основной поток: подключаюсь под горящие заявки как «план Б» и держу регулярный объём как основное направление набора — формат выбираете вы.</li>
+        </ul>
+        <p class="plan-a">«План Б» — это про скорость реакции. Но многие остаются со мной и на «плане А»: как с основным подрядчиком по набору, месяц за месяцем.</p>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>Как проходит работа</h2>
+      <div class="grid">
+        <div class="step"><b class="n">1</b><h3>Заявка</h3><p>Вы пишете пару строк о задаче — остальное я уточню в переписке.</p></div>
+        <div class="step"><b class="n">2</b><h3>Отбор</h3><p>Кандидаты отбираются из готовой базы — при большом объёме добираются дополнительно. Каждый проходит фильтр под вашу специфику.</p></div>
+        <div class="step"><b class="n">3</b><h3>Вывод людей</h3><p>Созвоны с кандидатом организуются в согласованные сроки. Расчёт — за тех, кто вышел.</p></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="cta">
+        <h2>Оставьте заявку</h2>
+        <p>Имя и контакт — отвечу в течение дня.</p>
+        <div class="form">
+          <input id="f-name" placeholder="Как вас зовут">
+          <input id="f-contact" placeholder="Телефон или Telegram / VK">
+          <textarea id="f-task" rows="3" placeholder="Сроки или объём — можно пропустить"></textarea>
+          <button class="send-btn" onclick="send()">Отправить заявку</button>
+        </div>
+        <p class="contact-note">Телефон или удобная соцсеть для связи:</p>
+        <div class="contact-row">
+          <a class="c-btn" href="tel:+79165888687">📞 8 916 588-86-87 · WhatsApp · MAX</a>
+          <a class="c-btn" href="https://t.me/Arishka_errr" target="_blank">✈️ Telegram: @Arishka_errr</a>
+          <a class="c-btn" href="https://vk.ru/orisha2006" target="_blank">VK · Арина</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>План А и Б — набор операторов колл-центров · удалённо по всей России · 2026</footer>
+
+  </div>
+<script>
+function mSend(){var c=document.getElementById('m-contact').value;var s='Заявка с сайта. Контакты: '+c;window.open('https://wa.me/79165888687?text='+encodeURIComponent(s),'_blank');}
+function send(){
+  var n=document.getElementById('f-name')?document.getElementById('f-name').value:'';
+  var c=document.getElementById('f-contact')?document.getElementById('f-contact').value:'';
+  var t=document.getElementById('f-task')?document.getElementById('f-task').value:'';
+  var s='Заявка с сайта. ';
+  if(n) s+='Имя: '+n+'. ';
+  if(c) s+='Контакты: '+c+'. ';
+  if(t) s+='Задача: '+t;
+  window.open('https://wa.me/79165888687?text='+encodeURIComponent(s),'_blank');
+}
+</script>
+</body>
+</html>
